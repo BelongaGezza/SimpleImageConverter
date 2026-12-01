@@ -37,7 +37,7 @@ log = "0.4"
 # `links` (webbrowser) is intentionally omitted: the GUI opens URLs via the `open` crate.
 eframe = { version = "0.37", default-features = false, features = ["accesskit", "clipboard", "default_fonts", "glow", "wayland", "x11"] }
 egui = "0.37"
-rfd = "0.17"
+rfd = "0.18"
 
 # 2D image processing
 image = "0.25"
